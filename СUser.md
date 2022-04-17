@@ -16,8 +16,16 @@ import { СUser } from "social-framework"
 | Count | Возвращает общее количество пользователей в базе |
 
 ## Add
-```ruby
-code and stuff
+```javascript
+
+let arFields = {
+email: value.email,
+login: value.login,
+password: value.password,
+first_name: value.login
+}
+let arUser = await CUser.Add ( arFields )
+
 ```
 
 ## GetById
