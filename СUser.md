@@ -20,7 +20,7 @@ import { СUser } from "social-framework"
 await CUser.Add ( arFields )
 ```
 
-### arFields - массив параметров
+### arFields - `array` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
 | email | `string` | Емайл |
