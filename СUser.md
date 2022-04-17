@@ -17,7 +17,7 @@ import { СUser } from "social-framework"
 
 ## Add
 ```javascript
-let arUser = await CUser.Add ( arFields )
+await CUser.Add ( arFields )
 ```
 
 ### arFields - массив параметров
