@@ -27,5 +27,6 @@ let arFields = {
 let arUser = await CUser.Add ( arFields )
 
 ```
+eslint: asd
 
 ## GetById
