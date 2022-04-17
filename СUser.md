@@ -19,10 +19,10 @@ import { СUser } from "social-framework"
 ```javascript
 
 let arFields = {
-email: value.email,
-login: value.login,
-password: value.password,
-first_name: value.login
+  email: value.email,
+  login: value.login,
+  password: value.password,
+  first_name: value.login
 }
 let arUser = await CUser.Add ( arFields )
 
