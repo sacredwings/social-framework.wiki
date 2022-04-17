@@ -17,7 +17,7 @@ import { СUser } from "social-framework"
 | GetCount | Возвращает количество пользователей из параметров запроса Get |
 | Count | Возвращает общее количество пользователей в базе |
 
-### Add
+### Add - Добавляет нового пользователя
 ```javascript
 await CUser.Add ( arFields )
 ```
