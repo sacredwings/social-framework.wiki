@@ -17,12 +17,12 @@ import { СUser } from "social-framework"
 | GetCount | Возвращает количество пользователей из параметров запроса Get |
 | Count | Возвращает общее количество пользователей в базе |
 
-## Add
+### Add
 ```javascript
 await CUser.Add ( arFields )
 ```
 
-### arFields - `array` - массив параметров
+arFields - `array` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
 | email | `string` | Электронная почта |
@@ -30,4 +30,4 @@ await CUser.Add ( arFields )
 | password | `string` | Пароль |
 | first_name | `string` | Имя |
 
-## GetById
+### GetById
