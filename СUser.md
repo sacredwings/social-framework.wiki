@@ -16,5 +16,8 @@ import { СUser } from "social-framework"
 | Count | Возвращает общее количество пользователей в базе |
 
 ## Add
+```ruby
+code and stuff
+```
 
 ## GetById
