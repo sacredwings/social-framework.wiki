@@ -17,16 +17,10 @@ import { СUser } from "social-framework"
 
 ## Add
 ```javascript
-
-let arFields = {
-  email: value.email,
-  login: value.login,
-  password: value.password,
-  first_name: value.login
-}
 let arUser = await CUser.Add ( arFields )
-
 ```
+
+### arFields - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
 | email | `string` | Емайл |
