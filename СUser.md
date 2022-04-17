@@ -23,7 +23,7 @@ await CUser.Add ( arFields )
 ### arFields - `array` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
-| email | `string` | Емайл |
+| email | `string` | Электронная почта |
 | login | `string` | Логин |
 | password | `string` | Пароль |
 | first_name | `string` | Имя |
