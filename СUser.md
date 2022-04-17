@@ -3,5 +3,5 @@
 ## Import
 import { СUser } from "social-framework"
 
-| Format | Resource | Use cases | Length |
-|--------|----------|-----------|--------|
+| Метод | Описание|
+|-------|---------|
