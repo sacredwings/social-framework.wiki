@@ -1,7 +1,9 @@
 # СUser - класс для управления пользователем
 
 ## Import
+```javascript
 import { СUser } from "social-framework"
+```
 
 ## Методы
 | Метод | Описание|
