@@ -5,7 +5,7 @@ import { СUser } from "social-framework"
 
 | Метод | Описание|
 | - | - |
-| [[ Add | СUser#Add ]] | Добавляет нового пользователя |
+| *[ Add | СUser#Add ]* | Добавляет нового пользователя |
 | GetById | Возвращает пользователя по Id |
 | GetByEmail | Возвращает пользователя по Email |
 | GetByLogin | Возвращает пользователя по Login |
