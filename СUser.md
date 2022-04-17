@@ -29,7 +29,9 @@ let arUser = await CUser.Add ( arFields )
 ```
 | Параметр | Тип | Описание |
 | - | - | - |
-| email | asd | Емайл |
-| `email` | asd | Емайл |
+| email | `string` | Емайл |
+| `login` | `string` | Емайл |
+| `password` | `string` | Емайл |
+| `first_name` | `string` | Емайл |
 
 ## GetById
