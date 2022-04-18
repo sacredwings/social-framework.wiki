@@ -68,3 +68,31 @@ arFields - `object` - массив параметров
 | login | `string` | Логин |
 | password | `string` | Пароль |
 | first_name | `string` | Имя |
+
+## Get
+Редактирует поля пользователя
+```javascript
+await CUser.Get( arFields )
+```
+arFields - `object` - массив параметров
+| Параметр | Тип | Описание |
+| - | - | - |
+| q | `string` | Поисковая фраза |
+| count | `int` | Количество |
+| offset | `int` | Сдвиг  |
+
+## GetCount
+Редактирует поля пользователя
+```javascript
+await CUser.GetCount( arFields )
+```
+arFields - `object` - массив параметров
+| Параметр | Тип | Описание |
+| - | - | - |
+| q | `string` | Поисковая фраза |
+
+## Count
+Редактирует поля пользователя
+```javascript
+await CUser.Count( )
+```
