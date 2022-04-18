@@ -12,7 +12,7 @@ import { СUser } from "social-framework"
 | [GetById](СUser#GetById) | Возвращает пользователя по Id |
 | [GetByEmail](СUser#GetByEmail) | Возвращает пользователя по Email |
 | [GetByLogin](СUser#GetByLogin) | Возвращает пользователя по Login |
-| [Edit](СUser#Edit)| Изменяет поля пользователя |
+| [Edit](СUser#Edit)| Редактирует поля пользователя |
 | [Get](СUser#Get) | Возвращает список пользователей |
 | [GetCount](СUser#GetCount) | Возвращает количество пользователей из параметров запроса Get |
 | [Count](СUser#Count) | Возвращает общее количество пользователей в базе |
@@ -31,7 +31,7 @@ arFields - `object` - массив параметров
 | first_name | `string` | Имя |
 
 ## GetById
-Добавляет нового пользователя
+Возвращает пользователя по Id
 ```javascript
 await CUser.GetById ( ids )
 ```
@@ -41,14 +41,14 @@ ids - `array` - массив параметров
 | [ id ] | `string` | Идентификатор в базе |
 
 ## GetByEmail
-Поиск пользователя по электронный почте
+Возвращает пользователя по Email
 ```javascript
 await CUser.GetByEmail( email )
 ```
 email - `string` - электронная почта
 
 ## GetByLogin
-Поиск пользователя по логину
+Возвращает пользователя по Login
 ```javascript
 await CUser.GetByLogin( login )
 ```
@@ -70,7 +70,7 @@ arFields - `object` - массив параметров
 | first_name | `string` | Имя |
 
 ## Get
-Загрузка списка пользователей
+Возвращает список пользователей
 ```javascript
 await CUser.Get( arFields )
 ```
@@ -82,7 +82,7 @@ arFields - `object` - массив параметров
 | offset | `int` | Сдвиг  |
 
 ## GetCount
-Количество пользователей
+Возвращает количество пользователей
 ```javascript
 await CUser.GetCount( arFields )
 ```
@@ -92,7 +92,7 @@ arFields - `object` - массив параметров
 | q | `string` | Поисковая фраза |
 
 ## Count
-Количество всех пользователей
+Возвращает общее количество пользователей в базе
 ```javascript
 await CUser.Count( )
 ```
