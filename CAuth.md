@@ -41,5 +41,7 @@ ids - `array` - массив параметров
 await CUser.AddToken ( userId, ip, browser )
 ```
 userId - `string` - идентификатор пользователя
+
 ip - `string` - IP адрес пользователя
+
 browser - `string` - браузер пользователя
