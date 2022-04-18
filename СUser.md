@@ -22,7 +22,6 @@ import { СUser } from "social-framework"
 ```javascript
 await CUser.Add ( arFields )
 ```
-
 arFields - `object` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
@@ -36,7 +35,6 @@ arFields - `object` - массив параметров
 ```javascript
 await CUser.GetById ( ids )
 ```
-
 ids - `array` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
@@ -47,6 +45,21 @@ ids - `array` - массив параметров
 ```javascript
 await CUser.GetByEmail( email )
 ```
+email - `string` - электронная почта
+
+## GetByLogin
+Добавляет нового пользователя
+```javascript
+await CUser.GetByLogin( login )
+```
+login - `string` - логин
+
+## Edit
+Добавляет нового пользователя
+```javascript
+await CUser.Edit( id, arFields )
+```
 | Параметр | Тип | Описание |
 | - | - | - |
-| email  | `string` | Идентификатор в базе |
+| id | `string` | Идентификатор в базе |
+| id | `string` | Идентификатор в базе |
