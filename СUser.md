@@ -60,6 +60,7 @@ login - `string` - логин
 await CUser.Edit( id, arFields )
 ```
 id - `string` - Идентификатор в базе
+
 arFields - `object` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
