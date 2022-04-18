@@ -1,11 +1,11 @@
 # СUser - класс управления пользователем
 
-# Import
+## Import
 ```javascript
 import { СUser } from "social-framework"
 ```
 
-# Методы
+## Методы
 | Метод | Описание|
 | - | - |
 | [Add](СUser#Add) | Добавляет нового пользователя |
