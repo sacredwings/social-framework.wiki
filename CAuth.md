@@ -26,8 +26,8 @@ arFields - `object` - массив параметров
 | browser | `string` | Браузер пользователя |
 
 <details> 
-  <summary>Пример</summary>
-   A1: JavaScript 
+ <summary>Пример</summary>
+ >A1: JavaScript 
 </details>
 
 ## GetById
