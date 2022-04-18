@@ -70,7 +70,7 @@ arFields - `object` - массив параметров
 | first_name | `string` | Имя |
 
 ## Get
-Редактирует поля пользователя
+Загрузка списка пользователей
 ```javascript
 await CUser.Get( arFields )
 ```
@@ -82,7 +82,7 @@ arFields - `object` - массив параметров
 | offset | `int` | Сдвиг  |
 
 ## GetCount
-Редактирует поля пользователя
+Количество пользователей
 ```javascript
 await CUser.GetCount( arFields )
 ```
@@ -92,7 +92,7 @@ arFields - `object` - массив параметров
 | q | `string` | Поисковая фраза |
 
 ## Count
-Редактирует поля пользователя
+Количество всех пользователей
 ```javascript
 await CUser.Count( )
 ```
