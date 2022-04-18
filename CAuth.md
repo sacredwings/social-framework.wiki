@@ -11,6 +11,7 @@ import { СAuth } from "social-framework"
 | [Login](СAuth#Login) | Авторизация пользователя по логину и паролю |
 | [GetById](СAuth#GetById) | Возвращает ключ по Id |
 | [AddToken](СAuth#AddToken) | Создает ключ |
+| [Auth](СAuth#Auth) | Возвращает авторизацию по Id и токену |
 
 ## Login
 Авторизация пользователя по логину и паролю
