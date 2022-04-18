@@ -1,3 +1,5 @@
+# СUser - класс управления пользователем
+
 # Import
 ```javascript
 import { СUser } from "social-framework"
