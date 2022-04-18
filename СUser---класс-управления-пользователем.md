@@ -1,11 +1,9 @@
-# СUser - класс управления пользователем
-
-## Import
+# Import
 ```javascript
 import { СUser } from "social-framework"
 ```
 
-## Методы
+# Методы
 | Метод | Описание|
 | - | - |
 | [Add](СUser#Add) | Добавляет нового пользователя |
@@ -17,7 +15,7 @@ import { СUser } from "social-framework"
 | GetCount | Возвращает количество пользователей из параметров запроса Get |
 | Count | Возвращает общее количество пользователей в базе |
 
-### Add - Добавляет нового пользователя
+## Add - Добавляет нового пользователя
 ```javascript
 await CUser.Add ( arFields )
 ```
@@ -30,4 +28,4 @@ arFields - `array` - массив параметров
 | password | `string` | Пароль |
 | first_name | `string` | Имя |
 
-### GetById
+## GetById
