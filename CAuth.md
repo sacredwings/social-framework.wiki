@@ -42,8 +42,17 @@ ids - `array` - массив параметров
 ```javascript
 await CUser.AddToken ( userId, ip, browser )
 ```
-userId - `string` - идентификатор пользователя
+userId - `string` - идентификатор пользователя</br>
+ip - `string` - IP адрес пользователя</br>
+browser - `string` - браузер пользователя</br>
 
-ip - `string` - IP адрес пользователя
-
-browser - `string` - браузер пользователя
+## Auth
+Возвращает авторизацию по Id и токену
+```javascript
+await CUser.Auth ( arFields )
+```
+arFields - `object` - массив параметров
+| Параметр | Тип | Описание |
+| - | - | - |
+| tid | `string` | Идентификатор токена |
+| token | `string` | Пароль |
