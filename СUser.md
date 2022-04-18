@@ -41,25 +41,29 @@ ids - `array` - массив параметров
 | [ id ] | `string` | Идентификатор в базе |
 
 ## GetByEmail
-Добавляет нового пользователя
+Поиск пользователя по электронный почте
 ```javascript
 await CUser.GetByEmail( email )
 ```
 email - `string` - электронная почта
 
 ## GetByLogin
-Добавляет нового пользователя
+Поиск пользователя по логину
 ```javascript
 await CUser.GetByLogin( login )
 ```
 login - `string` - логин
 
 ## Edit
-Добавляет нового пользователя
+Редактирует поля пользователя
 ```javascript
 await CUser.Edit( id, arFields )
 ```
+id - `string` - Идентификатор в базе
+arFields - `object` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
-| id | `string` | Идентификатор в базе |
-| id | `string` | Идентификатор в базе |
+| email | `string` | Электронная почта |
+| login | `string` | Логин |
+| password | `string` | Пароль |
+| first_name | `string` | Имя |
