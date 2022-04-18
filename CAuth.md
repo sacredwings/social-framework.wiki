@@ -43,9 +43,9 @@ ids - `array` - массив параметров
 ```javascript
 await CUser.AddToken ( userId, ip, browser )
 ```
-userId - `string` - идентификатор пользователя</br>
-ip - `string` - IP адрес пользователя</br>
-browser - `string` - браузер пользователя</br>
+userId - `string` - идентификатор пользователя<br>
+ip - `string` - IP адрес пользователя<br>
+browser - `string` - браузер пользователя<br>
 
 ## Auth
 Возвращает авторизацию по Id и токену
