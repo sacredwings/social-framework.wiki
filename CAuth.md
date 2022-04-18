@@ -27,7 +27,7 @@ arFields - `object` - массив параметров
 
 <details> 
  <summary>Пример</summary>
- >A1: JavaScript 
+ >> A1: JavaScript 
 </details>
 
 ## GetById
