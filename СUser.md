@@ -23,7 +23,7 @@ import { СUser } from "social-framework"
 await CUser.Add ( arFields )
 ```
 
-arFields - `array` - массив параметров
+arFields - `object` - массив параметров
 | Параметр | Тип | Описание |
 | - | - | - |
 | email | `string` | Электронная почта |
@@ -32,3 +32,12 @@ arFields - `array` - массив параметров
 | first_name | `string` | Имя |
 
 ## GetById
+Добавляет нового пользователя
+```javascript
+await CUser.GetById ( ids )
+```
+
+ids - `array` - массив параметров
+| Параметр | Тип | Описание |
+| - | - | - |
+| ids | `string` | Идентификатор в базе |
