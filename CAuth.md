@@ -24,10 +24,12 @@ arFields - `object` - массив параметров
 | password | `string` | Пароль |
 | ip | `string` | IP адрес пользователя |
 | browser | `string` | Браузер пользователя |
+
 <details> 
   <summary>Пример</summary>
    A1: JavaScript 
 </details>
+
 ## GetById
 Возвращает ключ по Id
 ```javascript
